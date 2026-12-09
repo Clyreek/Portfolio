@@ -15,9 +15,7 @@
   font-weight: 800;
   font-style: normal;
 }
-/* Landing Page CSS cause I'm dumb. */
-/* I Didn't read "1 CSS Sheet" Until I already made most of this */
-
+/* Landing Page.*/
 /* Container for Links and Header */
 .lpbody{
     display: inline-flex;
@@ -46,7 +44,7 @@
     border-style: none solid solid solid;
 }
 
-/* landing page header, Clyric Allen */
+/* landing page header, "Clyric Allen" */
 .lpheader{
     padding-right: 10%;
     text-align: center;
@@ -345,7 +343,7 @@ main iframe{
         width: 80%;
     }
 
-    /* Styliong for the main and header sextion of the landing page */
+    /* Styliong for the main and header section of the landing page */
     .lpheader, .lpmain{
         border-style: none;
 
